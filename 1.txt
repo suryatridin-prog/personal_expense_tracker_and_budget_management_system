@@ -1,0 +1,353 @@
+
+Personal Expense Tracker & Budget Management System (PETBMS)
+
+Project Level: Project Type: Console-Based Application
+Technology: Core Python Submission Type: Individual Project
+
+------------------------------------------------------------------------
+
+1. Project Description
+
+Develop a console-based Personal Expense Tracker & Budget Management
+System (PETBMS) using Python.
+
+The application should help an individual manage personal income, record
+daily expenses, organize transactions by category, set monthly budgets,
+monitor spending, and generate financial summaries.
+
+You must implement the application using Python fundamentals, with
+primary focus on program flow, operators, functions, Object-Oriented
+Programming (OOP), loops, collections, and exception handling.
+
+The application must be menu-driven and should allow users to perform
+different operations until they choose to exit.
+
+2. Project Requirements
+
+Your application must provide the following functionalities:
+
+1.  Create and manage a user profile.
+2.  Add multiple income records.
+3.  Add multiple expense records.
+4.  Display all income records.
+5.  Display all expense records.
+6.  Search for a transaction using its Transaction ID.
+7.  Filter transactions by type, category, or date.
+8.  Update transaction details.
+9.  Delete a transaction after confirmation.
+10. Set and update a monthly budget.
+11. Calculate total income and total expenses.
+12. Calculate the available balance.
+13. Calculate the remaining monthly budget.
+14. Display budget utilization percentage.
+15. Generate category-wise expense summaries.
+16. Generate a monthly financial report.
+17. Handle invalid input and runtime errors without terminating the
+    application unexpectedly.
+
+------------------------------------------------------------------------
+
+3. Module 1: Python Program Flow & Statements
+
+Implement the following requirements using Python program flow concepts.
+
+1.  How will you create a menu-driven application using Python?
+2.  How will you use indentation to organize your program blocks?
+3.  How will you use if, elif, and else statements to handle different
+    menu options?
+4.  How will you implement nested if statements to validate transaction
+    details?
+5.  How will you implement a while loop to keep the application running
+    until the user exits?
+6.  How will you use a for loop to display all income and expense
+    records?
+7.  How will you use the range() function to iterate through a
+    collection of transactions?
+8.  How will you use the break statement to stop searching when a
+    transaction is found?
+9.  How will you use the continue statement to skip transactions that do
+    not match a selected category?
+10. How will you use the pass statement as a placeholder while
+    developing an optional feature?
+11. How will you use conditional statements to identify whether the user
+    has stayed within the monthly budget?
+12. How will you use looping statements to calculate total income and
+    total expenses?
+
+4. Module 2: Operators & Data Collections
+
+Implement the following requirements using Python operators and
+collections.
+
+A. Operators
+
+1.  How will you use arithmetic operators to calculate total income,
+    total expenses, and available balance?
+2.  How will you use subtraction to calculate the remaining monthly
+    budget?
+3.  How will you use multiplication and division to calculate budget
+    utilization percentage?
+4.  How will you use comparison operators to check whether an expense
+    exceeds the available budget?
+5.  How will you use logical operators to validate multiple transaction
+    conditions?
+6.  How will you use assignment operators to update income, expenses,
+    and transaction totals?
+7.  How will you use membership operators to check whether an expense
+    category exists?
+8.  How will you demonstrate identity operators in a suitable
+    application condition?
+9.  How will you use a conditional expression (ternary operator) to
+    display the budget status?
+10. Demonstrate the use of arithmetic, comparison, logical, assignment,
+    membership, and identity operators in meaningful project operations.
+
+B. Collections
+
+11. How will you use a list to store multiple income and expense
+    transactions?
+12. How will you use a tuple to maintain a fixed collection of expense
+    categories?
+13. How will you use a set to maintain unique expense categories?
+14. How will you use a dictionary to store category-wise expense totals?
+15. How will you retrieve, update, search, and delete transaction
+    details from these collections?
+
+5. Module 3: Functions & Modular Programming
+
+Implement the application using reusable functions and separate Python
+modules.
+
+1.  Create a function to create a user profile.
+2.  Create a function to display user profile details.
+3.  Create a function to add an income record.
+4.  Create a function to add an expense record.
+5.  Create a function to display all transactions.
+6.  Create a function to search for a transaction using its ID.
+7.  Create a function to update transaction details.
+8.  Create a function to delete a transaction.
+9.  Create a function to calculate total income.
+10. Create a function to calculate total expenses.
+11. Create a function to calculate the available balance.
+12. Create a function to set and update the monthly budget.
+13. Create a function to calculate the remaining budget.
+14. Create a function to check the budget status.
+15. Create a function to calculate category-wise expenses.
+16. Create a function to generate the monthly financial report.
+17. How will you pass transaction details as function parameters?
+18. How will you return calculated values from functions?
+19. How will you implement default arguments in a suitable function?
+20. How will you demonstrate keyword arguments and positional arguments?
+21. How will you create and use a nested function for a related
+    calculation?
+22. How will you demonstrate local and global variable scope?
+23. How will you add suitable documentation strings (docstrings) to your
+    functions?
+24. How will you divide the application into separate Python modules?
+25. Create separate modules for user management, income, expenses,
+    budget, and reports.
+26. How will you import and use your custom modules in the main
+    application?
+
+6. Module 4: Object-Oriented Programming (OOP)
+
+Redesign the application using classes and objects.
+
+1.  Create a class named User to manage user profile information.
+2.  Create a class named Transaction to maintain common transaction
+    details.
+3.  Create a class named Income to manage income-related information.
+4.  Create a class named Expense to manage expense-related information.
+5.  Create a class named Budget to manage monthly budget details.
+6.  Create a class named ExpenseTracker to coordinate the overall
+    application.
+7.  Use constructors (init) to initialize class attributes.
+8.  How will you create objects for the classes and access their
+    methods?
+9.  How will you use self to access instance variables and methods?
+
+
+Expected Class Responsibilities
+
+-   User: Create, display, and update user information.
+-   Transaction: Maintain common transaction ID, amount, date, and
+    description.
+-   Income: Maintain income source and income amount.
+-   Expense: Maintain expense category and expense amount.
+-   Budget: Set budget, calculate remaining amount, and check budget
+    status.
+-   ExpenseTracker: Manage transactions, calculate balance, and
+    coordinate operations.
+-   ReportGenerator: Generate financial summaries and monthly reports.
+
+7. Module 5: Exception Handling & Error Handling
+
+Implement proper error handling throughout the application.
+
+1.  How will you handle invalid menu selections?
+2.  How will you handle situations where the user enters text instead of
+    a transaction amount?
+3.  How will you use try and except blocks while entering income and
+    expense details?
+4.  How will you handle multiple exceptions in a single operation?
+5.  How will you handle ValueError when the user enters an invalid
+    numeric value?
+6.  How will you handle ZeroDivisionError while calculating budget
+    utilization?
+7.  How will you handle KeyError when a requested transaction or
+    category is unavailable in a dictionary?
+8.  How will you handle TypeError when an operation receives an invalid
+    data type?
+9.  How will you use else to execute statements when no exception
+    occurs?
+10. How will you use finally to execute required cleanup or final
+    messages?
+11. How will you use raise to prevent zero or negative transaction
+    amounts?
+12. Create a custom exception named InvalidTransactionError.
+13. Create a custom exception named InvalidBudgetError.
+14. How will you prevent users from setting a zero or negative monthly
+    budget?
+15. How will you display meaningful error messages without terminating
+    the application unexpectedly?
+
+8. Module 6: Budget Calculations & Financial Reports
+
+Implement the following financial calculations and reporting operations.
+
+1.  Calculate total income from all income records.
+2.  Calculate total expenses from all expense records.
+3.  Calculate the available balance using total income minus total
+    expenses.
+4.  Calculate the remaining budget using monthly budget minus monthly
+    expenses.
+5.  Calculate budget utilization percentage.
+6.  Display a warning when 80% or more of the monthly budget is used.
+7.  Display an alert when expenses exceed the monthly budget.
+8.  Identify the highest expense transaction.
+9.  Identify the lowest expense transaction.
+10. Calculate category-wise expense totals.
+11. Identify the category with the highest spending.
+12. Generate a monthly income and expense summary.
+13. Display whether the user has stayed within the budget.
+14. Handle cases where no transactions are available.
+15. Ensure that calculations are performed only for the selected month
+    and year.
+
+Sample Calculation
+
+Monthly Budget : Rs. 20,000 Total Income : Rs. 40,000 Total Expenses :
+Rs. 16,000 Available Balance : Rs. 24,000 Remaining Budget : Rs. 4,000
+Budget Utilization : 80%
+
+Status: Warning – You have used 80% of your monthly budget.
+
+9. Module 7: File Handling
+
+Implement file handling to store and retrieve application data.
+
+1.  Create a file named users.txt to store user profile details.
+2.  Create a file named income.txt to store income records.
+3.  Create a file named expenses.txt to store expense records.
+4.  Create a file named budget.txt to store monthly budget details.
+5.  Create a file named reports.txt to store generated financial
+    reports.
+6.  How will you use different file handling modes (r, w, a, r+) in your
+    application?
+7.  Write income and expense information into the appropriate files.
+8.  Read and display previously stored transaction records.
+9.  Append new transactions without deleting existing records.
+10. How will you handle missing files and file-related exceptions?
+11. Use the with statement to safely open and close files.
+12. How will you retrieve previously stored information when the
+    application restarts?
+
+10. Project Architecture
+
+Organize your project using the following structure:
+
+    personal_expense_tracker/
+    |
+    |-- main.py
+    |-- user.py
+    |-- transaction.py
+    |-- income.py
+    |-- expense.py
+    |-- budget.py
+    |-- expense_tracker.py
+    |-- reports.py
+    |-- file_handler.py
+    |-- exceptions.py
+    |
+    |-- data/
+        |-- users.txt
+        |-- income.txt
+        |-- expenses.txt
+        |-- budget.txt
+        |-- reports.txt
+
+
+11. Expected Application Menu
+
+Your application should display the following menu:
+
+    ================================================
+           PERSONAL EXPENSE TRACKER & BUDGET SYSTEM
+    ================================================
+
+    1. Create User Profile
+    2. View User Profile
+    3. Add Income
+    4. Add Expense
+    5. View All Income Records
+    6. View All Expense Records
+    7. View All Transactions
+    8. Search Transaction
+    9. Update Transaction
+    10. Delete Transaction
+    11. Set Monthly Budget
+    12. View Budget Status
+    13. View Financial Summary
+    14. Generate Monthly Report
+    15. Exit
+
+    Enter your choice:
+
+The menu must be displayed repeatedly until the user selects Exit. Each
+menu option must call the appropriate function or class method.
+
+12. Testing Requirements
+
+Test your application using the following scenarios:
+
+1.  Create a new user profile.
+2.  Add multiple income records.
+3.  Add multiple expense records.
+4.  Enter zero or a negative transaction amount.
+5.  Enter text instead of a numeric amount.
+6.  Set a valid monthly budget.
+7.  Attempt to set an invalid monthly budget.
+8.  Calculate total income and total expenses.
+9.  Verify the available balance.
+10. Verify the remaining budget.
+11. Trigger the 80% budget warning.
+12. Trigger the budget exceeded alert.
+13. Search for an existing transaction.
+14. Search for a non-existing transaction.
+15. Delete an existing transaction.
+16. Attempt to delete a non-existing transaction.
+17. Generate a monthly report with records.
+18. Generate a monthly report without records.
+19. Verify category-wise expense totals.
+20. Restart the application and retrieve saved records.
+
+Prepare a test case document containing:
+
+-   Test Case ID
+-   Test Scenario
+-   Input
+-   Expected Result
+-   Actual Result
+-   Status (Pass/Fail)
+
+
